@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="QR placeholder">
+  <rect width="320" height="320" fill="#ffffff"/>
+  <rect x="16" y="16" width="288" height="288" fill="none" stroke="#0f172a" stroke-width="8"/>
+
+  <!-- finder patterns -->
+  <rect x="36" y="36" width="84" height="84" fill="none" stroke="#0f172a" stroke-width="10"/>
+  <rect x="52" y="52" width="52" height="52" fill="#0f172a"/>
+
+  <rect x="200" y="36" width="84" height="84" fill="none" stroke="#0f172a" stroke-width="10"/>
+  <rect x="216" y="52" width="52" height="52" fill="#0f172a"/>
+
+  <rect x="36" y="200" width="84" height="84" fill="none" stroke="#0f172a" stroke-width="10"/>
+  <rect x="52" y="216" width="52" height="52" fill="#0f172a"/>
+
+  <!-- random modules -->
+  <g fill="#0f172a">
+    <rect x="152" y="44" width="12" height="12"/>
+    <rect x="168" y="44" width="12" height="12"/>
+    <rect x="152" y="60" width="12" height="12"/>
+    <rect x="152" y="76" width="12" height="12"/>
+    <rect x="180" y="76" width="12" height="12"/>
+
+    <rect x="140" y="140" width="12" height="12"/>
+    <rect x="156" y="140" width="12" height="12"/>
+    <rect x="172" y="140" width="12" height="12"/>
+    <rect x="188" y="140" width="12" height="12"/>
+    <rect x="204" y="140" width="12" height="12"/>
+
+    <rect x="140" y="156" width="12" height="12"/>
+    <rect x="172" y="156" width="12" height="12"/>
+    <rect x="204" y="156" width="12" height="12"/>
+
+    <rect x="140" y="172" width="12" height="12"/>
+    <rect x="156" y="172" width="12" height="12"/>
+    <rect x="188" y="172" width="12" height="12"/>
+    <rect x="204" y="172" width="12" height="12"/>
+
+    <rect x="140" y="188" width="12" height="12"/>
+    <rect x="172" y="188" width="12" height="12"/>
+    <rect x="204" y="188" width="12" height="12"/>
+
+    <rect x="152" y="236" width="12" height="12"/>
+    <rect x="168" y="236" width="12" height="12"/>
+    <rect x="184" y="236" width="12" height="12"/>
+    <rect x="200" y="236" width="12" height="12"/>
+    <rect x="216" y="236" width="12" height="12"/>
+  </g>
+
+  <text x="160" y="308" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="12" fill="#334155">
+    Replace with your real QR image
+  </text>
+</svg>
+
