@@ -72,8 +72,8 @@ export const profile: ProfileData = {
   website: { label: 'Website', href: 'https://www.vinhdev04.com', display: 'www.vinhdev04.com' },
   github: { label: 'GitHub', href: 'https://github.com/TranQuangVinh04', display: 'github.com/TranQuangVinh04' },
   // Đặt link tới file CV (ví dụ: /cv.pdf) nếu bạn bỏ CV vào `public/`.
-  // TODO: copy CV_TranQuangVinh.pdf vào thư mục `public/` để nút tải hoạt động.
-  cv: { label: 'Tải CV', href: '/CV_TranQuangVinh.pdf', display: 'CV_TranQuangVinh.pdf' },
+  // File nằm trong `public/TranQuangVinhCV.pdf` sẽ được serve tại `/TranQuangVinhCV.pdf`
+  cv: { label: 'Tải CV', href: '/TranQuangVinhCV.pdf', display: 'TranQuangVinhCV.pdf' },
   nav: [
     { label: 'Trang chủ', href: '#home' },
     { label: 'Giới thiệu', href: '#about' },
