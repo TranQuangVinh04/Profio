@@ -354,7 +354,7 @@ function App() {
                     <div className="text-sm text-slate-900">Chưa có QR</div>
                   )}
                 </div>
-                <div className="mt-3 text-xs text-white/60">Bạn có thể thay bằng ảnh QR thật trong thư mục `public/`.</div>
+               
               </div>
             </div>
 
